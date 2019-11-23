@@ -8,4 +8,11 @@ Example:
 Use **-var '<key>=<value>'** or if using a file, **-var-file=<file/path.json>**
 
 Example:
+`$ packer build -var "access_key=abcabcabc" main.json`
+or
+`$ packer build -var-file="/path/to/variable.json" main.json`
+
+### 3. How to use **user** and **env** variables?
+
+Example:
 > https://github.com/vineetps/packer/blob/master/azure/windows.json
