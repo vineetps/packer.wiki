@@ -1,6 +1,9 @@
 ## Installing on ubuntu:
 `sudo snap install packer`
 
+## Installing on Mac:
+`brew install packer`
+
 
 ## To authenticate with Azure, packer requires 4 parameters as below:
 1. subscription id, which can be found under the **subscriptions** tab.
