@@ -8,7 +8,7 @@
 3. client id, create an app under **azure active directory >> app registration >> create app** and get id.
 4. client secret, create a secret under the above app.
 
-``
+` `
 This is not enough, you need to provide access to the app of a resource group/subscription group.
 * For this, go under **subscription tab >> IAM >> Add >> Add role assignment**
 * Choose role as **contributor** and in **select** tab, type in the name of app as Azure will not provide in the drop down (poor microsoft!).
