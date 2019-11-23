@@ -5,9 +5,9 @@ Example:
 > https://github.com/vineetps/packer/blob/master/azure/windows.json
 
 ### 2. How to pass variables through CLI?
-Use **-var '<key>=<value>'** 
+Use **-var** 
 `$ packer build -var "access_key=abcabcabc" main.json`
-or if using a file, **-var-file=<file/path.json>**
+or if using a file, **-var-file**
 `$ packer build -var-file="/path/to/variable.json" main.json`
 
 ### 3. How to use **user** and **env** variables?
